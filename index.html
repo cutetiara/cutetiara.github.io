@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="scroll-smooth">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tiara｜新媒体宣发 · 影视策划 · 整合营销</title>
+  <meta name="description" content="Tiara 的个人主页：新媒体宣发、影视策划、整合营销与增长案例。包含项目案例、关键指标、服务能力与联系信息。" />
+  <meta name="theme-color" content="#2563eb" />
+  <meta property="og:title" content="Tiara｜新媒体宣发 · 影视策划 · 整合营销" />
+  <meta property="og:description" content="增长导向的宣发策划与落地，覆盖短视频、话题运营、跨平台整合营销。" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="/cover.png" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='50' fill='%232563eb'/><text x='50' y='58' font-size='56' text-anchor='middle' fill='white' font-family='Arial'>T</text></svg>">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    // Tailwind config for dark mode via class
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ["PingFang SC","Inter", "-apple-system","BlinkMacSystemFont","Segoe UI","Roboto","Helvetica Neue","Arial","Noto Sans SC","sans-serif"],
+          },
+          boxShadow: {
+            smooth: '0 10px 25px rgba(0,0,0,0.08)'
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .glass { backdrop-filter: saturate(140%) blur(8px); background: rgba(255,255,255,.7); }
+    .dark .glass { background: rgba(17,24,39,.7); }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Tiara",
+    "jobTitle": "新媒体宣发 / 影视策划 / 整合营销",
+    "email": "mailto:yourname@xxx.com",
+    "affiliation": {"@type":"Organization","name":"RRTV","url":"https://d.rrsp.com.cn/"},
+    "url": "https://your-github-username.github.io/",
+    "knowsAbout": ["短视频营销","整合传播","影视宣发","话题运营","KOL投放","增长"],
+    "alumniOf": "",
+    "sameAs": []
+  }
+  </script>
+</head>
+<body class="bg-gradient-to-b from-gray-50 to-gray-100 dark:from-gray-900 dark:to-gray-950 text-gray-800 dark:text-gray-100">
+  <!-- NAV -->
+  <header class="sticky top-0 z-50 border-b border-gray-200/70 dark:border-gray-800/60 glass">
+    <div class="mx-auto max-w-6xl px-4 py-3 flex items-center justify-between">
+      <a href="#top" class="flex items-center gap-2 font-semibold"><span class="inline-flex h-8 w-8 items-center justify-center rounded-lg bg-blue-600 text-white">T</span><span>Tiara</span></a>
+      <nav class="hidden md:flex items-center gap-6 text-sm">
+        <a href="#about" class="hover:text-blue-600">关于我</a>
+        <a href="#metrics" class="hover:text-blue-600">关键指标</a>
+        <a href="#cases" class="hover:text-blue-600">项目案例</a>
+        <a href="#services" class="hover:text-blue-600">服务能力</a>
+        <a href="#contact" class="hover:text-blue-600">联系</a>
+      </nav>
+      <div class="flex items-center gap-2">
+        <button id="themeBtn" class="rounded-xl border px-3 py-1.5 text-sm hover:bg-gray-100 dark:hover:bg-gray-800">🌙/☀️</button>
+        <a href="#contact" class="hidden sm:inline-flex items-center gap-2 rounded-xl bg-blue-600 px-4 py-2 text-white hover:bg-blue-700 shadow-smooth">合作洽谈</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="top" class="relative">
+    <div class="mx-auto max-w-6xl px-4 pt-12 pb-10 grid md:grid-cols-2 gap-8 items-center">
+      <div>
+        <h1 class="text-4xl md:text-5xl font-extrabold leading-tight tracking-tight">新媒体宣发 · 影视策划 · 整合营销</h1>
+        <p class="mt-4 text-gray-600 dark:text-gray-300">以<strong class="text-blue-600">增长</strong>为导向的全链路方案：策略制定 → 内容生产 → 投放优化 → 数据复盘。擅长抖音/快手/B站/微博/小红书等多平台联动与话题破圈。</p>
+        <div class="mt-6 flex flex-wrap gap-3">
+          <span class="rounded-full bg-blue-50 text-blue-700 dark:bg-blue-900/30 dark:text-blue-200 px-3 py-1 text-xs">KOL矩阵</span>
+          <span class="rounded-full bg-emerald-50 text-emerald-700 dark:bg-emerald-900/30 dark:text-emerald-200 px-3 py-1 text-xs">品效合一</span>
+          <span class="rounded-full bg-fuchsia-50 text-fuchsia-700 dark:bg-fuchsia-900/30 dark:text-fuchsia-200 px-3 py-1 text-xs">数据驱动</span>
+        </div>
+        <div class="mt-8 flex gap-3">
+          <a href="#cases" class="rounded-xl bg-blue-600 px-5 py-3 text-white hover:bg-blue-700 shadow-smooth">查看案例</a>
+          <a href="#contact" class="rounded-xl border px-5 py-3 hover:bg-gray-100 dark:hover:bg-gray-800">获取方案</a>
+        </div>
+      </div>
+      <div class="md:pl-6">
+        <div class="relative overflow-hidden rounded-2xl shadow-smooth ring-1 ring-black/5">
+          <img src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?q=80&w=1200&auto=format&fit=crop" alt="新媒体宣发与增长" class="w-full object-cover h-72 md:h-96">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="py-12">
+    <div class="mx-auto max-w-6xl px-4 grid lg:grid-cols-3 gap-8">
+      <div class="lg:col-span-2">
+        <h2 class="text-2xl font-bold mb-4">关于我</h2>
+        <p class="text-gray-700 dark:text-gray-300 leading-relaxed">嗨，我是 <strong>Tiara</strong>，专注影视与游戏的整合宣发，负责策略、创意、投放与数据复盘。过往合作包含爱奇艺、腾讯视频、B站、快手、网易等平台/品牌。我的方法论：<em>洞察人群 → 设计话题 → 内容生产 → 精准投放 → 复盘增长</em>。</p>
+        <div class="mt-6 grid sm:grid-cols-2 gap-4">
+          <div class="rounded-2xl border p-4">
+            <h3 class="font-semibold">联系方式</h3>
+            <p class="mt-2 text-sm">邮箱：<a class="text-blue-600" href="mailto:yourname@xxx.com">yourname@xxx.com</a><br>微信：yourname<br>机构：<a class="text-blue-600" href="https://d.rrsp.com.cn/" target="_blank">RRTV</a></p>
+          </div>
+          <div class="rounded-2xl border p-4">
+            <h3 class="font-semibold">擅长领域</h3>
+            <ul class="mt-2 text-sm space-y-1 list-disc list-inside">
+              <li>短视频内容策划与投放（抖音/快手/B站/小红书）</li>
+              <li>影视与游戏宣发整合方案</li>
+              <li>KOL/KOC矩阵联动与话题运营</li>
+              <li>数据分析与ROI优化、复盘报告</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <aside class="lg:col-span-1">
+        <div class="rounded-2xl border p-5 bg-white/70 dark:bg-gray-900/40">
+          <h3 class="font-semibold">可交付物</h3>
+          <ul class="mt-3 text-sm space-y-2">
+            <li>▶ 宣发策略PPT（可落地执行）</li>
+            <li>▶ 账号内容月历与脚本库</li>
+            <li>▶ 投放计划表与预算拆解</li>
+            <li>▶ 数据看板与周报/复盘</li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- METRICS -->
+  <section id="metrics" class="py-12 bg-white/70 dark:bg-gray-900/40">
+    <div class="mx-auto max-w-6xl px-4">
+      <h2 class="text-2xl font-bold mb-6">关键指标（部分）</h2>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <div class="rounded-2xl border p-6 text-center">
+          <div class="text-3xl font-extrabold">5.3亿+</div>
+          <div class="mt-1 text-xs text-gray-500">单活动最高全网播放</div>
+        </div>
+        <div class="rounded-2xl border p-6 text-center">
+          <div class="text-3xl font-extrabold">1.2亿</div>
+          <div class="mt-1 text-xs text-gray-500">话题总曝光（案例）</div>
+        </div>
+        <div class="rounded-2xl border p-6 text-center">
+          <div class="text-3xl font-extrabold">-22%</div>
+          <div class="mt-1 text-xs text-gray-500">投放CPC优化幅度</div>
+        </div>
+        <div class="rounded-2xl border p-6 text-center">
+          <div class="text-3xl font-extrabold">ROI 1:4.3</div>
+          <div class="mt-1 text-xs text-gray-500">品效合一回收（片方）</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FILTERS -->
+  <section class="py-10" aria-labelledby="filter-heading">
+    <div class="mx-auto max-w-6xl px-4">
+      <div class="flex items-center justify-between gap-4 flex-wrap">
+        <h2 id="filter-heading" class="text-2xl font-bold">项目案例</h2>
+        <div class="flex gap-2 text-sm">
+          <button data-filter="all" class="filter-btn rounded-full border px-4 py-2">全部</button>
+          <button data-filter="film" class="filter-btn rounded-full border px-4 py-2">网络电影</button>
+          <button data-filter="drama" class="filter-btn rounded-full border px-4 py-2">影视剧</button>
+          <button data-filter="game" class="filter-btn rounded-full border px-4 py-2">游戏宣发</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CASES -->
+  <section id="cases" class="pb-4">
+    <div class="mx-auto max-w-6xl px-4 grid md:grid-cols-2 gap-6">
+      <!-- Case 1 -->
+      <article class="case-card group rounded-2xl bg-white dark:bg-gray-900 border overflow-hidden shadow-smooth" data-tags="film">
+        <img alt="地宫笔记之五百龙首" class="h-44 w-full object-cover" src="https://images.unsplash.com/photo-1524255684952-d7185b509571?q=80&w=1200&auto=format&fit=crop" />
+        <div class="p-5">
+          <h3 class="text-xl font-bold">《地宫笔记之五百龙首》（2020）</h3>
+          <p class="text-sm text-gray-500">奇幻冒险 · 主演：刘冠麟 · <a class="text-blue-600" target="_blank" href="https://movie.douban.com/subject/35200744/">豆瓣</a></p>
+          <ul class="mt-3 grid grid-cols-2 gap-2 text-xs">
+            <li class="rounded-lg bg-gray-50 dark:bg-gray-800 p-2">目标：提升爱奇艺热度</li>
+            <li class="rounded-lg bg-gray-50 dark:bg-gray-800 p-2">动作：抖音/快手达人120+</li>
+            <li class="rounded-lg bg-gray-50 dark:bg-gray-800 p-2">优化：CPC低于行业-18%</li>
+            <li class="rounded-lg bg-gray-50 dark:bg-gray-800 p-2">结果：话题1.2亿曝光</li>
+          </ul>
+          <details class="mt-3">
+            <summary class="cursor-pointer text-sm text-blue-600">展开更多（策略&复盘）</summary>
+            <div class="mt-3 space-y-2 text-sm leading-6">
+              <p><strong>人群洞察：</strong>冒险题材受众向男性18-35岁集中，偏一二线城市；水下探墓元素为差异化记忆点。</p>
+              <p><strong>内容策略：</strong>策划#水下古墓有多危险 话题；达人混剪“沉浸式呼吸感”片段；二创素材包供UGC扩散。</p>
+              <p><strong>投放优化：</strong>分层人群 + 动作兴趣标签；创意A/B测试（水下惊险 vs. 角色反转）；出价目标ROI≥4。</p>
+              <p><strong>数据复盘：</strong>单条视频最高4600万播放，站内热度峰值6200，新增点击贡献18%。</p>
+            </div>
+          </details>
+        </div>
+      </article>
+
+      <!-- Case 2 -->
+      <article class="case-card group rounded-2xl bg-white dark:bg-gray-900 border overflow-hidden shadow-smooth" data-tags="film">
+        <img alt="暴走狂花之正义校花" class="h-44 w-full object-cover" src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?q=80&w=1200&auto=format&fit=crop" />
+        <div class="p-5">
+          <h3 class="text-xl font-bold">《暴走狂花之正义校花》（2021）</h3>
+          <p class="text-sm text-gray-500">动作喜剧 · 出品人：包贝尔 · <a class="text-blue-600" target="_blank" href="https://movie.douban.com/subject/35400713/">豆瓣</a></p>
+          <ul class="mt-3 grid grid-cols-2 gap-2 text-xs">
+            <li class="rounded-lg bg-gray-50 dark:bg-gray-800 p-2">目标：系列保持高热度</li>
+            <li class="rounded-lg bg-gray-50 dark:bg-gray-800 p-2">动作：抖音挑战赛</li>
+            <li class="rounded-lg bg-gray-50 dark:bg-gray-800 p-2">优化：CPC -22%</li>
+            <li class="rounded-lg bg-gray-50 dark:bg-gray-800 p-2">结果：3.1亿播放</li>
+          </ul>
+          <details class="mt-3">
+            <summary class="cursor-pointer text-sm text-blue-600">展开更多（策略&复盘）</summary>
+            <div class="mt-3 space-y-2 text-sm leading-6">
+              <p><strong>活动玩法：</strong>“功夫女团”挑战赛，示范动作+音乐统一，降低创作门槛。</p>
+              <p><strong>矩阵联动：</strong>快手MCN+校园社团共创，推动话题持续发酵。</p>
+              <p><strong>成效：</strong>挑战赛3.1亿播放，系列两部累计分账票房2100万，平台热度连续10日TOP3。</p>
+            </div>
+          </details>
+        </div>
+      </article>
+
+      <!-- Case 3 -->
+      <article class="case-card group rounded-2xl bg-white dark:bg-gray-900 border overflow-hidden shadow-smooth" data-tags="film">
+        <img alt="张震讲故事之洗脸女生的传说" class="h-44 w-full object-cover" src="https://images.unsplash.com/photo-1537633552985-df8429e8048b?q=80&w=1200&auto=format&fit=crop" />
+        <div class="p-5">
+          <h3 class="text-xl font-bold">《张震讲故事之洗脸女生的传说》（2021）</h3>
+          <p class="text-sm text-gray-500">悬疑惊悚 · 国民级IP · <a class="text-blue-600" target="_blank" href="https://movie.douban.com/subject/35419518/">豆瓣</a></p>
+          <ul class="mt-3 grid grid-cols-2 gap-2 text-xs">
+            <li class="rounded-lg bg-gray-50 dark:bg-gray-800 p-2">目标：提升女性占比</li>
+            <li class="rounded-lg bg-gray-50 dark:bg-gray-800 p-2">动作：恐怖垂类达人90+</li>
+            <li class="rounded-lg bg-gray-50 dark:bg-gray-800 p-2">联动：小红书变装话题</li>
+            <li class="rounded-lg bg-gray-50 dark:bg-gray-800 p-2">结果：女性占比45%→71%</li>
+          </ul>
+          <details class="mt-3">
+            <summary class="cursor-pointer text-sm text-blue-600">展开更多（策略&复盘）</summary>
+            <div class="mt-3 space-y-2 text-sm leading-6">
+              <p><strong>创意：</strong>“洗脸前后反差”定制贴纸；训练悬疑节奏的转场模板。</p>
+              <p><strong>投放：</strong>CPA出价+女性兴趣包分发；夜间档位提升转化。</p>
+              <p><strong>成效：</strong>72小时内站内热度+2300点，点击率提升至9.8%。</p>
+            </div>
+          </details>
+        </div>
+      </article>
+
+      <!-- Case 4 Drama -->
+      <article class="case-card group rounded-2xl bg-white dark:bg-gray-900 border overflow-hidden shadow-smooth" data-tags="drama">
+        <img alt="灵丹妙药不及你" class="h-44 w-full object-cover" src="https://images.unsplash.com/photo-1490111718993-d98654ce6cf7?q=80&w=1200&auto=format&fit=crop" />
+        <div class="p-5">
+          <h3 class="text-xl font-bold">《灵丹妙药不及你》（2021）</h3>
+          <p class="text-sm text-gray-500">古装爱情 · 中医文化+甜宠 · <a class="text-blue-600" target="_blank" href="https://movie.douban.com/subject/35605558/">豆瓣</a></p>
+          <ul class="mt-3 grid grid-cols-2 gap-2 text-xs">
+            <li class="rounded-lg bg-gray-50 dark:bg-gray-800 p-2">目标：站内指数增长</li>
+            <li class="rounded-lg bg-gray-50 dark:bg-gray-800 p-2">动作：B站UP主共创40+</li>
+            <li class="rounded-lg bg-gray-50 dark:bg-gray-800 p-2">话题：#中医也能发糖</li>
+            <li class="rounded-lg bg-gray-50 dark:bg-gray-800 p-2">结果：指数+40%，热搜</li>
+          </ul>
+          <details class="mt-3">
+            <summary class="cursor-pointer text-sm text-blue-600">展开更多（策略&复盘）</summary>
+            <div class="mt-3 space-y-2 text-sm leading-6">
+              <p><strong>内容类型：</strong>古风配乐+手写体字幕；“科普+甜宠”混剪降低门槛。</p>
+              <p><strong>渠道：</strong>B站+微博联动，UP主二创挑战营。</p>
+              <p><strong>成效：</strong>单条视频480万播放，微博话题阅读5000万，讨论12万。</p>
+            </div>
+          </details>
+        </div>
+      </article>
+
+      <!-- Case 5 Game -->
+      <article class="case-card group rounded-2xl bg-white dark:bg-gray-900 border overflow-hidden shadow-smooth" data-tags="game">
+        <img alt="球球大作战×巨人网络" class="h-44 w-full object-cover" src="https://images.unsplash.com/photo-1483695028939-5bb13f8648b0?q=80&w=1200&auto=format&fit=crop" />
+        <div class="p-5">
+          <h3 class="text-xl font-bold">《球球大作战》× 巨人网络</h3>
+          <p class="text-sm text-gray-500"><a class="text-blue-600" target="_blank" href="https://www.douban.com/game/26789825/">豆瓣</a></p>
+          <ul class="mt-3 grid grid-cols-2 gap-2 text-xs">
+            <li class="rounded-lg bg-gray-50 dark:bg-gray-800 p-2">目标：拉新+活跃</li>
+            <li class="rounded-lg bg-gray-50 dark:bg-gray-800 p-2">动作：原创主题曲</li>
+            <li class="rounded-lg bg-gray-50 dark:bg-gray-800 p-2">事件：抖音舞蹈接力</li>
+            <li class="rounded-lg bg-gray-50 dark:bg-gray-800 p-2">结果：5.3亿播放</li>
+          </ul>
+          <details class="mt-3">
+            <summary class="cursor-pointer text-sm text-blue-600">展开更多（策略&复盘）</summary>
+            <div class="mt-3 space-y-2 text-sm leading-6">
+              <p><strong>线下联动：</strong>10城主题展+城市地标打卡任务。</p>
+              <p><strong>投放：</strong>激活成本优化19%，留存提升。</p>
+              <p><strong>成效：</strong>线下总到场110万人次；QQ音乐飙升榜TOP1。</p>
+            </div>
+          </details>
+        </div>
+      </article>
+
+      <!-- Case 6 Game -->
+      <article class="case-card group rounded-2xl bg-white dark:bg-gray-900 border overflow-hidden shadow-smooth" data-tags="game">
+        <img alt="梦幻西游主题曲宣发" class="h-44 w-full object-cover" src="https://images.pexels.com/photos/194511/pexels-photo-194511.jpeg?_gl=1*10a8bie*_ga*NzI3NTUzOTUuMTc1NDkwMTIwMg..*_ga_8JE65Q40S6*czE3NTQ5MDEyMDIkbzEkZzEkdDE3NTQ5MDEzMzgkajYwJGwwJGgw" />
+        <div class="p-5">
+          <h3 class="text-xl font-bold">《梦幻西游》主题曲宣发 × 0713再就业男团 × 网易</h3>
+          <p class="text-sm text-gray-500"><a class="text-blue-600" target="_blank" href="https://www.douban.com/game/10739919/">豆瓣</a></p>
+          <ul class="mt-3 grid grid-cols-2 gap-2 text-xs">
+            <li class="rounded-lg bg-gray-50 dark:bg-gray-800 p-2">目标：话题破圈</li>
+            <li class="rounded-lg bg-gray-50 dark:bg-gray-800 p-2">动作：B站微综艺</li>
+            <li class="rounded-lg bg-gray-50 dark:bg-gray-800 p-2">投放：跨平台分发</li>
+            <li class="rounded-lg bg-gray-50 dark:bg-gray-800 p-2">结果：热搜分榜第2</li>
+          </ul>
+          <details class="mt-3">
+            <summary class="cursor-pointer text-sm text-blue-600">展开更多（策略&复盘）</summary>
+            <div class="mt-3 space-y-2 text-sm leading-6">
+              <p><strong>内容：</strong>三期微综艺+幕后花絮+互动任务。</p>
+              <p><strong>互动：</strong>弹幕互动率6.5%，网易云音乐评论5.4万条。</p>
+              <p><strong>投放：</strong>微博游戏分榜热搜第2，B站总播放2000万。</p>
+            </div>
+          </details>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="py-12">
+    <div class="mx-auto max-w-6xl px-4">
+      <h2 class="text-2xl font-bold">服务能力</h2>
+      <div class="mt-6 grid md:grid-cols-3 gap-5">
+        <div class="rounded-2xl border p-6 bg-white dark:bg-gray-900">
+          <h3 class="font-semibold">策略与规划</h3>
+          <ul class="mt-3 text-sm space-y-2 list-disc list-inside">
+            <li>用户洞察、竞品研究、定位与人群划分</li>
+            <li>宣发节奏与KPI拆解</li>
+            <li>多平台联动与预算分配</li>
+          </ul>
+        </div>
+        <div class="rounded-2xl border p-6 bg-white dark:bg-gray-900">
+          <h3 class="font-semibold">内容与制作</h3>
+          <ul class="mt-3 text-sm space-y-2 list-disc list-inside">
+            <li>短视频脚本库、视觉规范与素材包</li>
+            <li>达人共创/挑战赛玩法设计</li>
+            <li>直播/地推/线下事件整合</li>
+          </ul>
+        </div>
+        <div class="rounded-2xl border p-6 bg-white dark:bg-gray-900">
+          <h3 class="font-semibold">投放与数据</h3>
+          <ul class="mt-3 text-sm space-y-2 list-disc list-inside">
+            <li>出价策略、创意A/B测试、转化优化</li>
+            <li>监测看板、周报与复盘</li>
+            <li>ROI测算与增长归因</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="py-12 bg-white/70 dark:bg-gray-900/40">
+    <div class="mx-auto max-w-6xl px-4 grid md:grid-cols-2 gap-8 items-center">
+      <div>
+        <h2 class="text-2xl font-bold">合作洽谈</h2>
+        <p class="mt-3 text-gray-600 dark:text-gray-300">欢迎提供项目信息（题材、目标平台、预算区间、时间表）。我会在24小时内给出初步方向与时间排期建议。</p>
+        <ul class="mt-4 text-sm space-y-2 list-disc list-inside">
+          <li>邮箱：<a class="text-blue-600" href="mailto:yourname@xxx.com">yourname@xxx.com</a></li>
+          <li>微信：yourname</li>
+          <li>所在地：线上协作优先</li>
+        </ul>
+      </div>
+      
+  </section>
+
+  <footer class="border-t py-6 text-center text-sm text-gray-500">
+    <p>© <span id="y"></span> Tiara · 新媒体宣发专家</p>
+  </footer>
+
+  <script>
+    // Dark mode toggle
+    const themeBtn = document.getElementById('themeBtn');
+    const root = document.documentElement;
+    const saved = localStorage.getItem('theme');
+    if(saved === 'dark' || (!saved && window.matchMedia('(prefers-color-scheme: dark)').matches)){
+      root.classList.add('dark');
+    }
+    themeBtn.addEventListener('click',()=>{
+      root.classList.toggle('dark');
+      localStorage.setItem('theme', root.classList.contains('dark') ? 'dark' : 'light');
+    });
+
+    // Year
+    document.getElementById('y').textContent = new Date().getFullYear();
+
+    // Simple filter
+    const btns = document.querySelectorAll('.filter-btn');
+    const cards = document.querySelectorAll('.case-card');
+    btns.forEach(b=>{
+      b.addEventListener('click',()=>{
+        const f = b.dataset.filter;
+        btns.forEach(x=>x.classList.remove('bg-blue-600','text-white'));
+        b.classList.add('bg-blue-600','text-white');
+        cards.forEach(c=>{
+          c.style.display = (f==='all'||c.dataset.tags.includes(f))? 'block' : 'none';
+        })
+      })
+    });
+  </script>
+</body>
+</html>
